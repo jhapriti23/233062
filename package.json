@@ -1,0 +1,16 @@
+{
+  "name": "react",
+  "version": "1.0.0",
+  "description": "test \r 1. for craeting react project fist command is \r npm create vite@latest\r Project name:\r │  01vitereact\r npm run dev\r project link :\r http://localhost:5173/",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.16.0"
+  }
+}
